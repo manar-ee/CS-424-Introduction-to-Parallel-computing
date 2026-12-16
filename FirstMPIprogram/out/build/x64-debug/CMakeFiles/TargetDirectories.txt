@@ -1,0 +1,5 @@
+C:/Users/manar/source/repos/FirstMPIprogram/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/manar/source/repos/FirstMPIprogram/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/manar/source/repos/FirstMPIprogram/out/build/x64-debug/FirstMPIprogram/CMakeFiles/FirstMPIprogram.dir
+C:/Users/manar/source/repos/FirstMPIprogram/out/build/x64-debug/FirstMPIprogram/CMakeFiles/edit_cache.dir
+C:/Users/manar/source/repos/FirstMPIprogram/out/build/x64-debug/FirstMPIprogram/CMakeFiles/rebuild_cache.dir
