@@ -1,0 +1,16 @@
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.Form1.resources
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.vbproj.GenerateResource.cache
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.AssemblyInfoInputs.cache
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.AssemblyInfo.vb
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.vbproj.CoreCompileInputs.cache
+C:\Users\manar\source\repos\Wind_proj\bin\Debug\net8.0-windows\Wind_proj.exe
+C:\Users\manar\source\repos\Wind_proj\bin\Debug\net8.0-windows\Wind_proj.deps.json
+C:\Users\manar\source\repos\Wind_proj\bin\Debug\net8.0-windows\Wind_proj.runtimeconfig.json
+C:\Users\manar\source\repos\Wind_proj\bin\Debug\net8.0-windows\Wind_proj.dll
+C:\Users\manar\source\repos\Wind_proj\bin\Debug\net8.0-windows\Wind_proj.pdb
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.dll
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\refint\Wind_proj.dll
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.pdb
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\Wind_proj.genruntimeconfig.cache
+C:\Users\manar\source\repos\Wind_proj\obj\Debug\net8.0-windows\ref\Wind_proj.dll
