@@ -1,0 +1,13 @@
+﻿  Installing vcpkg dependencies to C:\Users\manar\source\repos\Lab5_1\vcpkg_installed\x64-windows\
+  "C:\Users\manar\vcpkg\vcpkg.exe" install  --x-wait-for-lock --triplet "x64-windows" --vcpkg-root "C:\Users\manar\vcpkg\\" "--x-manifest-root=C:\Users\manar\source\repos\Lab5_1\\" "--x-install-root=C:\Users\manar\source\repos\Lab5_1\vcpkg_installed\x64-windows\\" 
+  Fetching registry information from https://github.com/microsoft/vcpkg (HEAD)...
+EXEC : error : failed to fetch ref HEAD from repository https://github.com/microsoft/vcpkg
+  failed to execute: "C:\Program Files\Git\cmd\git.exe" "--git-dir=C:\Users\manar\AppData\Local\vcpkg\registries\git\.git" "--work-tree=C:\Users\manar\AppData\Local\vcpkg\registries\git" -c core.autocrlf=false fetch --update-shallow -- https://github.com/microsoft/vcpkg HEAD
+EXEC : error : git failed with exit code: (128).
+  starting fsmonitor-daemon in 'C:/Users/manar/AppData/Local/vcpkg/registries/git'
+EXEC : error : 4424 bytes of body are still expected
+  fetch-pack: unexpected disconnect while reading sideband packet
+  fatal: early EOF
+  fatal: fetch-pack: invalid index-pack output
+  
+C:\Users\manar\vcpkg\scripts\buildsystems\msbuild\vcpkg.targets(183,5): error MSB3073: The command ""C:\Users\manar\vcpkg\vcpkg.exe" install  --x-wait-for-lock --triplet "x64-windows" --vcpkg-root "C:\Users\manar\vcpkg\\" "--x-manifest-root=C:\Users\manar\source\repos\Lab5_1\\" "--x-install-root=C:\Users\manar\source\repos\Lab5_1\vcpkg_installed\x64-windows\\" " exited with code 1.
